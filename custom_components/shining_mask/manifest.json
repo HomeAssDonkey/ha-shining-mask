@@ -20,10 +20,10 @@
     "websocket_api",
     "zeroconf"
   ],
-  "documentation": "https://github.com/A7QG59F2/ha-shining-mask",
+  "documentation": "https://github.com/HomeAssDonkey/ha-shining-mask",
   "integration_type": "device",
   "iot_class": "assumed_state",
-  "issue_tracker": "https://github.com/A7QG59F2/ha-shining-mask/issues",
+  "issue_tracker": "https://github.com/HomeAssDonkey/ha-shining-mask/issues",
   "requirements": [],
   "version": "0.29.1"
 }
