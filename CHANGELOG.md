@@ -4,6 +4,8 @@ All notable changes. Versions follow semver: new features bump the minor number,
 
 ## Unreleased
 
+- The pull request rules in `CLAUDE.md` are now the same in all of Adam's repos: every PR aims at `main`, stays a draft until it is done and tested, and goes back to draft (with a comment saying why) before it is changed. So: merge only PRs that aren't drafts. Nothing in the project itself changed.
+  After merging: nothing to do.
 - **The repository moved to the `HomeAssDonkey` GitHub organisation.** Links and clone addresses in this repo now use `HomeAssDonkey/…` instead of `A7QG59F2/…`. The old addresses still redirect, so nothing breaks in the meantime.
   After merging: if you installed it through HACS, remove the old custom repository and add `https://github.com/HomeAssDonkey/ha-shining-mask`. Nothing else changes.
 
